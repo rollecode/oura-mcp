@@ -1,3 +1,9 @@
+### 1.2.3: 2026-12-25
+
+* Show where access goes on login page
+* Block other sites from framing login page
+* Hide server paths from error replies
+
 ### 1.2.2: 2026-11-24
 
 * Add Oura wordmark and colors to sign-in page
